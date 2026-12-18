@@ -1,0 +1,15 @@
+
+Analysis,Parameter,Result,Interpretation
+MALAT1,Reference length,7472 nt,Full reference RNA sequence
+MALAT1,GC content,38.58%,Nucleotide composition
+4PLX,Reference length,76 nt,Experimental RNA construct
+4PLX,GC content,34.21%,Nucleotide composition
+Sequence alignment,Method,Smith-Waterman,Exploratory local alignment
+Sequence alignment,Alignment score,108,Using match +2 mismatch -1 gap -2
+Sequence alignment,Sequence identity,78.49%,73 matches over 93 alignment columns
+Sequence alignment,Query coverage,98.68%,75 of 76 nucleotides aligned
+Candidate region,Coordinates,6980-7072,Region corresponding to the local alignment
+Candidate region,A-rich tract,7054-7066,13 consecutive adenines
+Structural analysis,PDB chains,A B C,Observed RNA chains in 4PLX
+Structural analysis,Inter-chain contacts,156,Atom pairs within 4 Angstrom
+Structural analysis,Base contacts,Exploratory,Contacts between base atoms within 4 Angstrom
